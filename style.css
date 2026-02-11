@@ -1,0 +1,150 @@
+/* ========== ROOT VARIABLES ========== */
+:root {
+    --primary-purple: #6c63ff;
+    --secondary-purple: #5a52d5;
+    --bg-gradient: linear-gradient(135deg, #a8c0ff 0%, #3f2b96 100%);
+    --card-bg: #ffffff;
+    --text-color: #333;
+    --label-color: #555;
+}
+
+/* ========== GLOBAL RESET ========== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: var(--bg-gradient);
+    min-height: 100vh;
+    padding: 20px;
+    color: var(--text-color);
+}
+
+/* ========== MAIN CONTAINER ========== */
+.container h1 {
+    text-align: center;
+    color: white;
+    margin-bottom: 30px;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.2);
+}
+
+/* ========== DASHBOARD LAYOUT ========== */
+.dashboard {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* ========== CARD STYLE (FORM + EVENTS) ========== */
+.form-section,
+.events-section {
+    background: var(--card-bg);
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    flex: 1;
+    min-width: 320px;
+}
+
+/* ========== HEADINGS ========== */
+h2 {
+    color: var(--primary-purple);
+    margin-bottom: 15px;
+    font-size: 1.4rem;
+}
+
+/* ========== FORM STYLING ========== */
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    font-size: 0.9rem;
+    color: var(--label-color);
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 0.9rem;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+/* ========== BUTTONS ========== */
+button {
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    background-color: var(--primary-purple);
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.2s ease;
+}
+
+button:hover {
+    background-color: var(--secondary-purple);
+}
+
+/* ========== EVENTS SECTION ========== */
+.controls {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.controls button {
+    flex: 1;
+    font-size: 0.85rem;
+}
+
+/* ========== EVENT CONTAINER ========== */
+#eventContainer {
+    min-height: 150px;
+    border: 2px dashed #eee;
+    border-radius: 10px;
+    padding: 15px;
+}
+
+.empty-state {
+    text-align: center;
+    color: #999;
+}
+
+/* ========== DEMO SECTION ========== */
+.demo-section {
+    max-width: 1100px;
+    margin: 30px auto 0;
+    background: var(--card-bg);
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.demo-box {
+    background-color: #f8f9fa;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #eee;
+}
+
+.demo-content {
+    font-size: 1rem;
+    color: #666;
+}
